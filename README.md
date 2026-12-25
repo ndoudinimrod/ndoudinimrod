@@ -18,7 +18,7 @@ I have experience working on **vulnerability management**, **IT audit frameworks
 - 🔍 Interested in: IT Audit · GRC · Vulnerability Management · Compliance · Pentest
 - 🛠️ Stack: Python · Batch · VBA · JavaScript · Java · C · Kotlin · SQL · CSS · React
 - 📄 Portfolio: [ndoudinimrod.github.io](https://ndoudinimrod.github.io/)
-- 💼 CV : [ndoudinimrod.github.io](https://ndoudinimrod.github.io//assets/CV_US.pdf)
+- 💼 CV : [English](https://ndoudinimrod.github.io//assets/CV_US.pdf)
 
 ---
 
@@ -30,7 +30,7 @@ J'ai travaillé sur des problématiques de **gestion des vulnérabilités**, **a
 - 🔍 Domaines : Audit IT · GRC · Gestion des vulnérabilités · Conformité · Cybersécurité
 - 🛠️ Stack : Python · Batch · VBA · JavaScript · Java · C · Kotlin · SQL · CSS · React 
 - 📄 Portfolio : [ndoudinimrod.github.io](https://ndoudinimrod.github.io/)
-- 💼 CV: [ndoudinimrod.github.io](https://ndoudinimrod.github.io//assets/CV_FR.pdf)
+- 💼 CV: [Français](https://ndoudinimrod.github.io//assets/CV_FR.pdf)
 
 ---
 
