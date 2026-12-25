@@ -52,7 +52,7 @@ J'ai travaillé sur des problématiques de **gestion des vulnérabilités**, **a
 
 | Projet/Project | Description | Stack |
 |--------|-------------|-------|
-| [🟦🟩🟨🟥 Multi-Level Roadmap & Gantt Template](https://github.com/ndoudinimrod/roadmap_PERSONAL) | <em>Multi-level quarterly roadmap & Gantt planning template<br>Modèle de roadmap multi-niveaux & Gantt</em> | <strong>Excel</strong> |
+| [🟦🟩🟨🟥 Multi-Level Roadmap & Gantt](https://github.com/ndoudinimrod/roadmap_PERSONAL) | <em>Multi-level quarterly roadmap & Gantt planning template<br>Modèle de roadmap multi-niveaux & Gantt</em> | <strong>Excel</strong> |
 | [📋✅ Tasks Manager](https://github.com/ndoudinimrod/tasks-manage_PERSONAL) | <em>Personal task management & tracking tool<br>Outil de gestion et suivi des tâches personnelles</em> | <strong>Excel</strong> |
 | [🔒 Automated IT Audit Framework](https://github.com/ndoudinimrod/PROJECTS_NDOUDI_Nimrod/tree/main/Automated%20IT%20Audit%20%26%20Compliance%20Framework%20%5BPERSONAL%5D) | <em>Automated IT audit & compliance framework <br>Framework d'audit IT automatisé & conformité</em> | <strong>Excel · VBA · Word</strong> |
 | [🗺️ Cartographie Audit IT](https://github.com/ndoudinimrod/PROJECTS_NDOUDI_Nimrod/tree/main/Cartographie%20Audit%20IT%20%5BPERSONAL%5D) | <em>IT Risk Mapping and Controls<br>Cartographie des risques et contrôles IT</em> | <strong>Excel</strong> |
