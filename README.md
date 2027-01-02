@@ -8,6 +8,9 @@
   📍 <strong>Paris, France </strong> 
 </p>
 
+![Portofolio](portofolioNimrod.png)
+
+
 ---
 
 ## 🇬🇧 About me
